@@ -45,7 +45,7 @@ st.markdown("""
 
 # ---------------- LOAD MODEL ---------------- #
 
-model = pickle.load(open("MY_model.pkl", "rb"))
+model = pickle.load(open("My_model.pkl", "rb"))
 
 # ---------------- UI ---------------- #
 
